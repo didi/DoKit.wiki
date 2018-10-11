@@ -1,16 +1,5 @@
 ## DoraemonKit
 
-<div  align="center">    
- <img src="https://javer.oss-cn-shanghai.aliyuncs.com/doraemon/openSource/doraemon.jpeg" width = "150" height = "100" alt="图片名称" align=left />
-</div>
-
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-<br/>
-
 一款适用于iOS App的线下测试工具集合。
 
 ## DoraemonKit具有哪些功能
