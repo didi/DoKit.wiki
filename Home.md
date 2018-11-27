@@ -141,6 +141,8 @@ tip：为什么要分区subspec呢？
 
 [iOS工具集DoraemonKit技术实现（一）](https://www.jianshu.com/p/00763123dbc4)
 
+[iOS研发助手DoraemonKit技术实现（二）](https://www.jianshu.com/p/4091870ca3f0)
+
 
 
 
