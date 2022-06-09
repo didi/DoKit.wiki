@@ -1,1 +1,11 @@
-# permission-privacy-check
+# DoKit 隐私合规检测工具
+
+
+背景介绍
+
+功能要求
+
+技术要求
+
+
+参考资料
