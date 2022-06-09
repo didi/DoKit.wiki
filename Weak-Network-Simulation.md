@@ -18,8 +18,9 @@
 
 参考资料
 
-https://github.com/xjasonlyu/tun2socks
-https://github.com/shadowsocks/shadowsocks-android
+* https://github.com/xjasonlyu/tun2socks
+* https://github.com/shadowsocks/shadowsocks-android
+* https://wetest.qq.com/products/qnet
 
 
 
